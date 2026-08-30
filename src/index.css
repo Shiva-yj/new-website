@@ -6,10 +6,10 @@
 }
 :root {
     --primary: #1C1C1E;
---accent: #C9A227;
---text: #2D2D2D;
---light: #FAFAF8;
---white: #FFFFFF;
+    --accent: #C9A227;
+    --text: #2D2D2D;
+    --light: #FAFAF8;
+    --white: #FFFFFF;
     --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 
 }
