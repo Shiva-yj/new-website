@@ -9,7 +9,7 @@ function AboutSection() {
         </div>
         <div className='about-copy'>
           <h1>About Me</h1>
-          <p>Hi! I'm 😎 barath nithin KT ,an ❤️‍🔥 smart boy and 👨‍💻 intermediate developer from ✨MSRUAS✨ </p>
+          <p>Hi! I'm  barath nithin KT , an  intermediate developer from MSRUAS </p>
         </div>
       </div>
     </section>
